@@ -64,7 +64,7 @@
 
 	/* type */
 	--font-sans:
-		'ELandChoice', 'Pretendard Variable', Pretendard, -apple-system, BlinkMacSystemFont,
+		'Pretendard Variable', 'ELandChoice', Pretendard, -apple-system, BlinkMacSystemFont,
 		system-ui, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Helvetica Neue', sans-serif;
 	--font-mono: 'SFMono-Terminal', ui-monospace, 'SFMono-Regular', Menlo, monospace;
 

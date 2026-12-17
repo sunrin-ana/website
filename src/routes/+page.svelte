@@ -46,10 +46,10 @@
 	}
 	.ana {
 		color: var(--brand-ink);
-		font-weight: 600;
+		font-weight: 700;
 	}
 	strong {
-		font-weight: 600;
+		font-weight: bolder;
 	}
 	@media (max-width: 640px) {
 		.hero {
