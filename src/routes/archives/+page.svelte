@@ -177,19 +177,6 @@
 			{/if}
 		</section>
 
-		<!-- ============ SUBMIT (split) ============ -->
-		<section class="row submit">
-			<div class="submit-copy">
-				<h2>프로젝트 추가하기</h2>
-				<p>
-					부원이 만든 서비스는 <code>src/lib/archives.js</code>에 항목을 추가하면 이 페이지에
-					표시됩니다.
-				</p>
-			</div>
-			<a class="btn btn-line" href="https://github.com/sunrin-ana" target="_blank" rel="noopener"
-				>GitHub ↗</a
-			>
-		</section>
 	</div>
 </main>
 

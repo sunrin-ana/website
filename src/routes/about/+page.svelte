@@ -12,12 +12,12 @@
 		{
 			icon: 'app' as const,
 			title: 'Application',
-			body: '사용자를 위한 서비스를 만들고'
+			body: '사용자를 위한 서비스를 개발합니다.'
 		},
 		{
 			icon: 'arch' as const,
 			title: 'Architecture',
-			body: '그 서비스의 구조를 설계합니다'
+			body: '백엔드부터 서버 인프라까지, 서비스의 구조를 설계합니다.'
 		}
 	];
 

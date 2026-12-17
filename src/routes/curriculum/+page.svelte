@@ -20,7 +20,7 @@
 		<section class="row bare hero">
 			<div class="hero-text">
 				<h1>Curriculum</h1>
-				<p>AnA 의 1년 커리큘럼입니다</p>
+				<p>AnA의 1년 커리큘럼입니다.</p>
 			</div>
 			<!-- <nav class="jump" aria-label="트랙 바로가기">
 				{#each tracks as t, i}
